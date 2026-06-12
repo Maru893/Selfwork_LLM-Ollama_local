@@ -1,5 +1,5 @@
-# Scrivi un prompt che traduca un testo dall'italiano all'inglese e viceversa.
-# Usa il prompt per tradurre una breve descrizione di un prodotto.
+# Consegna: Scrivi un prompt che traduca un testo dall'italiano all'inglese e viceversa. Usa il prompt per tradurre una breve descrizione di un prodotto.
+ 
 
 import ollama
 
